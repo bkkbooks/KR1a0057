@@ -1,0 +1,86 @@
+canonical_identifier: bkk:krp/KR1a0057/v1
+canonical_location: https://kanripo.org/bkk/KR1a0057/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 易學啟蒙小傳
+  date: '2015-08-24 21:55:47.098001'
+  source:
+    repository: kanripo
+    path: KR1a0057
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR1a0057_000.yaml, hash: 'sha256:1603ddbda70596a7b98856744dc8e00697936529ea74ce3720e04586a509ff79'}
+  - {seq: 1, filename: KR1a0057_001.yaml, hash: 'sha256:8ad05f12c4af67f5e7fb57cc77c54ec18210349362a2773fd9a681bd21cfa4fc'}
+  - {seq: 2, filename: KR1a0057_002.yaml, hash: 'sha256:170d0c2b497d0942caa2bfe5181e29658dda7dd4ea6fcc2b43def87786078211'}
+  - {seq: 3, filename: KR1a0057_003.yaml, hash: 'sha256:ed35d4f025ac0c4cd4a51b13a26dbb0a462b37f0efd150db508c922e6d23a9cc'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR1a0057_000.markers.yaml, hash: 'sha256:cbf7dc60e5355bbc6fa612cd8a7453440f962af67cff3d13c71e9b7df014f4ae'}
+  - {seq: 1, role: markers, filename: assets/KR1a0057_001.markers.yaml, hash: 'sha256:e8b83e21a2f3efc9048ffbbdfee408e8957315b3879c97113a4c19a2581e43db'}
+  - {seq: 2, role: markers, filename: assets/KR1a0057_002.markers.yaml, hash: 'sha256:1270279de0d9a111887488f4e52321f2073e17a1aeed60ec08e42b4c6cb8f941'}
+  - {seq: 3, role: markers, filename: assets/KR1a0057_003.markers.yaml, hash: 'sha256:f1f56b1c1db05ba6e9445bae07f60c404cecd8da99fcee88e33399b0124f5a0e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR1a0057_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 447
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR1a0057_WYG_000-3a
+    span:
+    - body
+    - 447
+    - 1072
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR1a0057_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 4252
+  label: 易學啟蒙小傳
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR1a0057_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 323
+  label: 跋
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR1a0057_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 3538
+  label: 易學啟蒙古經傳周易古經發題
+  type: section
+  level: 1
+hash: sha256:8ca6c4c233011053b3b5dd64c3bb81332aee1d872fff0ba8c24a14577b6e672e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
