@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1a0057/v1
 canonical_location: https://kanripo.org/bkk/KR1a0057/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 易學啟蒙小傳
   date: '2015-08-24 21:55:47.098001'
@@ -20,15 +20,15 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR1a0057_000.yaml, hash: 'sha256:54ef40c19808faa86c6750d895e5de080db55d464b29efa16a606dd0f9db69e1'}
-  - {seq: 1, filename: KR1a0057_001.yaml, hash: 'sha256:b715aa5ac1e2357553739f6ac7b6d9a4de32d7c7f50580d0672617c124ae95eb'}
-  - {seq: 2, filename: KR1a0057_002.yaml, hash: 'sha256:7c81c1762be0dc7a8529ed3ad08fe50898894a63f4589d0ff862a3d5d2b5265e'}
-  - {seq: 3, filename: KR1a0057_003.yaml, hash: 'sha256:7899bbd342362f3e3aae600fcadda1387a0d0a81a1fb1ba4aead18716de86102'}
+  - {seq: 0, filename: KR1a0057_000.yaml, hash: 'sha256:6919775c3091d8a30418d29bac6e64e73912ba75b92e4ab98afc6d07bc2559e5'}
+  - {seq: 1, filename: KR1a0057_001.yaml, hash: 'sha256:1e7bf6f406d7b5bd86485cefc71603d5dbc363c9b0ad2b2c5896e052f9b1c696'}
+  - {seq: 2, filename: KR1a0057_002.yaml, hash: 'sha256:6a67886fbf6bf3ce6a3416b7d527359822d8d8561f62b62cf5cd525f1250be42'}
+  - {seq: 3, filename: KR1a0057_003.yaml, hash: 'sha256:4cab9aeac62d0d859ba5dca8a5d25dc872013cf9d9cc8bd64b18eac0891fe02e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR1a0057_000.markers.yaml, hash: 'sha256:1974c4c6aeaa6bf74c77b6a4a9828071362a437873c56d4fb7f641df7bd37738'}
-  - {seq: 1, role: markers, filename: assets/KR1a0057_001.markers.yaml, hash: 'sha256:dac0a8bed9fe3d9b49715dbe7be807be2bdec849a81f70c346a18ee390f2813f'}
-  - {seq: 2, role: markers, filename: assets/KR1a0057_002.markers.yaml, hash: 'sha256:d16d78f5eb0601a09ab6ba27e0ce0725462274440e4c0169618ae994b5b12c8f'}
-  - {seq: 3, role: markers, filename: assets/KR1a0057_003.markers.yaml, hash: 'sha256:21a3c0075512a8f50ae054939ab690fd6dd52f332230b85241f9a2d9a26bd5b4'}
+  - {seq: 0, role: markers, filename: assets/KR1a0057_000.markers.yaml, hash: 'sha256:7a4e115d3cfbcddf7c711c1cb532bc77c5ebbe6f94009b889235ef8302fd4ec6'}
+  - {seq: 1, role: markers, filename: assets/KR1a0057_001.markers.yaml, hash: 'sha256:d07bf86de29b5ed001ea9f45e664cad9b0b1495bb3a33efd4ef176921e5ff252'}
+  - {seq: 2, role: markers, filename: assets/KR1a0057_002.markers.yaml, hash: 'sha256:857cdc814df6f2d4186531bc6423992aad1d2d0eef70da05ebceee94a191cf7d'}
+  - {seq: 3, role: markers, filename: assets/KR1a0057_003.markers.yaml, hash: 'sha256:635b5e3319c0783425787bd854078f4c6e739d872439e7e67aa0ea305dac0899'}
 table_of_contents:
 - ref:
     seq: 0
@@ -80,4 +80,7 @@ table_of_contents:
   label: 易學啟蒙古經傳周易古經發題
   type: section
   level: 1
-hash: sha256:00498b8811e9f77ff3f763c1d9cda40912a1ced54a15ea3a661f8d65d9e18c4f
+hash: sha256:0646e1c30527bc954cc89b797a270708806c6a31f18b647cbaef68e28f4f3de8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
