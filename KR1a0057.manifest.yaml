@@ -25,10 +25,10 @@ assets:
   - {seq: 2, filename: KR1a0057_002.yaml, hash: 'sha256:6a67886fbf6bf3ce6a3416b7d527359822d8d8561f62b62cf5cd525f1250be42'}
   - {seq: 3, filename: KR1a0057_003.yaml, hash: 'sha256:4cab9aeac62d0d859ba5dca8a5d25dc872013cf9d9cc8bd64b18eac0891fe02e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR1a0057_000.markers.yaml, hash: 'sha256:7a4e115d3cfbcddf7c711c1cb532bc77c5ebbe6f94009b889235ef8302fd4ec6'}
-  - {seq: 1, role: markers, filename: assets/KR1a0057_001.markers.yaml, hash: 'sha256:d07bf86de29b5ed001ea9f45e664cad9b0b1495bb3a33efd4ef176921e5ff252'}
+  - {seq: 0, role: markers, filename: assets/KR1a0057_000.markers.yaml, hash: 'sha256:551cd9074517734100735263b815d139f4b559e80fafffd68db79f5bacebac81'}
+  - {seq: 1, role: markers, filename: assets/KR1a0057_001.markers.yaml, hash: 'sha256:bc37f975c118217263c06af5943b794cd766a7c8a7a51e34f7d93cd303810bd7'}
   - {seq: 2, role: markers, filename: assets/KR1a0057_002.markers.yaml, hash: 'sha256:857cdc814df6f2d4186531bc6423992aad1d2d0eef70da05ebceee94a191cf7d'}
-  - {seq: 3, role: markers, filename: assets/KR1a0057_003.markers.yaml, hash: 'sha256:635b5e3319c0783425787bd854078f4c6e739d872439e7e67aa0ea305dac0899'}
+  - {seq: 3, role: markers, filename: assets/KR1a0057_003.markers.yaml, hash: 'sha256:1700294a4465db78e7bf3acb0ed72bcb3ec28d8dd8a5074ad9ba03a83fb5f48b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -80,7 +80,7 @@ table_of_contents:
   label: 易學啟蒙古經傳周易古經發題
   type: section
   level: 1
-hash: sha256:0646e1c30527bc954cc89b797a270708806c6a31f18b647cbaef68e28f4f3de8
+hash: sha256:721822ee11bbea6044b9b54ea3747b2dfa674e853bd4a72764a4cb2533993184
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
